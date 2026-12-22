@@ -1,107 +1,86 @@
-﻿{
+{
     "2026-12-01":  {
                        "views":  29,
-                       "watchHours":  0.1,
-                       "revenue":  0
+                       "watchHours":  0.1
                    },
     "2026-12-02":  {
                        "views":  34,
-                       "watchHours":  0.3,
-                       "revenue":  0
+                       "watchHours":  0.3
                    },
     "2026-12-03":  {
                        "views":  29,
-                       "watchHours":  0.6,
-                       "revenue":  0
+                       "watchHours":  0.6
                    },
     "2026-12-04":  {
                        "views":  62,
-                       "watchHours":  1.9,
-                       "revenue":  0
+                       "watchHours":  1.9
                    },
     "2026-12-05":  {
                        "views":  3133,
-                       "watchHours":  196.1,
-                       "revenue":  0
+                       "watchHours":  196.1
                    },
     "2026-12-06":  {
                        "views":  13012,
-                       "watchHours":  1018.9,
-                       "revenue":  0
+                       "watchHours":  1018.9
                    },
     "2026-12-07":  {
                        "views":  15058,
-                       "watchHours":  1183.7,
-                       "revenue":  0
+                       "watchHours":  1183.7
                    },
     "2026-12-08":  {
                        "views":  27660,
-                       "watchHours":  1930.8,
-                       "revenue":  0
+                       "watchHours":  1930.8
                    },
     "2026-12-09":  {
                        "views":  14571,
-                       "watchHours":  892.1,
-                       "revenue":  0
+                       "watchHours":  892.1
                    },
     "2026-12-10":  {
                        "views":  5956,
-                       "watchHours":  300.9,
-                       "revenue":  0
+                       "watchHours":  300.9
                    },
     "2026-12-11":  {
                        "views":  3759,
-                       "watchHours":  181.5,
-                       "revenue":  0
+                       "watchHours":  181.5
                    },
     "2026-12-12":  {
                        "views":  3713,
-                       "watchHours":  155.7,
-                       "revenue":  0
+                       "watchHours":  155.7
                    },
     "2026-12-13":  {
                        "views":  3859,
-                       "watchHours":  170.3,
-                       "revenue":  0
+                       "watchHours":  170.3
                    },
     "2026-12-14":  {
                        "views":  4361,
-                       "watchHours":  199.7,
-                       "revenue":  0
+                       "watchHours":  199.7
                    },
     "2026-12-15":  {
                        "views":  4505,
-                       "watchHours":  250.3,
-                       "revenue":  0
+                       "watchHours":  250.3
                    },
     "2026-12-16":  {
                        "views":  5352,
-                       "watchHours":  244.9,
-                       "revenue":  0
+                       "watchHours":  244.9
                    },
     "2026-12-17":  {
                        "views":  3684,
-                       "watchHours":  123.6,
-                       "revenue":  0
+                       "watchHours":  123.6
                    },
     "2026-12-18":  {
                        "views":  3725,
-                       "watchHours":  138,
-                       "revenue":  0
+                       "watchHours":  138
                    },
     "2026-12-19":  {
                        "views":  4198,
-                       "watchHours":  164.8,
-                       "revenue":  0
+                       "watchHours":  164.8
                    },
     "2026-12-20":  {
                        "views":  4950,
-                       "watchHours":  242.5,
-                       "revenue":  0
+                       "watchHours":  242.5
                    },
     "2026-12-21":  {
                        "views":  4222,
-                       "watchHours":  180.8,
-                       "revenue":  0
+                       "watchHours":  180.8
                    }
 }
