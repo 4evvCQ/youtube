@@ -1,0 +1,8 @@
+﻿{
+  "channels": [
+    {"id": "chereshynskyi", "name": "Черешинський", "channelId": "UC-D2Oi_xOt7_nrOj8l_cN_A", "authuser": null},
+    {"id": "goodbuykitai", "name": "Goodbuy Kitai", "channelId": "UCC9h7hbQ48eae_vQbSJzOHQ", "authuser": 2},
+    {"id": "wildiora", "name": "Wildiora", "channelId": "UCi6-P6XiIuRsTYCP8xODmFA", "authuser": 1}
+  ],
+  "metrics": ["views", "watchHours", "subscribers", "revenue", "impressions", "ctr", "newComments", "unanswered", "repliesPublished"]
+}

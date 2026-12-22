@@ -1,0 +1,21 @@
+﻿<!doctype html><html lang="uk"><meta charset="utf-8"><title>YouTube — статистика каналів</title>
+<style>body{font:15px system-ui;margin:24px;max-width:980px}table{border-collapse:collapse;width:100%;margin:8px 0 24px}td,th{border-bottom:1px solid #ddd;padding:6px 10px;text-align:right}th:first-child,td:first-child{text-align:left}.up{color:#0a7d33}.dn{color:#b3261e}select{font:inherit;padding:4px}</style>
+<h1>YouTube — статистика каналів</h1>
+<label>Канал: <select id="ch"></select></label>
+<div id="out"></div>
+<script>
+const M={views:"Перегляди",watchHours:"Години перегляду",subscribers:"Нові підписники",revenue:"Дохід",impressions:"Покази",ctr:"CTR %",newComments:"Нові коментарі",unanswered:"Без відповіді",repliesPublished:"Відповідей"};
+const j=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const iso=d=>d.toISOString().slice(0,10);
+async function load(id){const now=new Date(),out={};for(let i=0;i<2;i++){const d=new Date(now.getFullYear(),now.getMonth()-i,1);const k=iso(d).slice(0,7);Object.assign(out,await j(`data/${id}/${k}.json`));}return out}
+function sum(data,prefix,m,upTo){let s=0,n=0;for(const[d,v]of Object.entries(data))if(d.startsWith(prefix)&&(!upTo||d.slice(8)<=upTo)&&v[m]!=null){s+=+v[m];n++}return n?s:null}
+const f=v=>v==null?"—":(Math.round(v*100)/100).toLocaleString("uk");
+const delta=(a,b)=>a==null||b==null||b==0?"—":`<span class="${a>=b?"up":"dn"}">${a>=b?"▲":"▼"} ${Math.abs((a-b)/b*100).toFixed(1)}%</span>`;
+async function render(id){const data=await load(id),now=new Date();
+const y=new Date(now-864e5),y2=new Date(now-2*864e5),cm=iso(now).slice(0,7),pm=iso(new Date(now.getFullYear(),now.getMonth()-1,1)).slice(0,7),day=iso(now).slice(8);
+let h="<table><tr><th>Показник</th><th>Вчора</th><th>Позавчора</th><th>Зміна</th><th>Цей місяць</th><th>Минулий (до цієї дати)</th><th>Зміна</th></tr>";
+for(const m in M){const a=data[iso(y)]?.[m],b=data[iso(y2)]?.[m],c=sum(data,cm,m),p=sum(data,pm,m,day);
+h+=`<tr><td>${M[m]}</td><td>${f(a)}</td><td>${f(b)}</td><td>${delta(a,b)}</td><td>${f(c)}</td><td>${f(p)}</td><td>${delta(c,p)}</td></tr>`}
+document.getElementById("out").innerHTML=h+"</table>"}
+j("channels.json").then(c=>{const s=document.getElementById("ch");c.channels.forEach(x=>s.add(new Option(x.name,x.id)));s.onchange=()=>render(s.value);render(c.channels[0].id)});
+</script></html>
