@@ -47,7 +47,7 @@ footer{color:#9ca3af;font-size:12px}
  {"title":"Olpererhütte & Schlegeisspeicher in 4K | Zillertal Alps, Austria","date":"2026-12-18","views":44,"comments":0,"duration":"1:18:42"},
  {"title":"Vorderkaserklamm Gorge Walk, Austria - 4K Nature Ambience (1.5 Hours)","date":"2026-12-17","views":30,"comments":0,"duration":"1:33:25"},
  {"title":"Epic Nature Trail through Liechtensteinklamm Gorge","date":"2025-08-04","views":201,"comments":1,"duration":"1:17:23"}
-]}}/*END*/;</script>
+]},"subs":{"chereshynskyi":{"2026-12-22":{"total":1907,"gain28":376}},"goodbuykitai":{"2026-12-22":{"total":143,"gain28":4}},"wildiora":{"2026-12-22":{"total":26,"gain28":1}}}}/*END*/;</script>
 <script>
 const COL={chereshynskyi:"#2563eb",goodbuykitai:"#ea580c",wildiora:"#059669"};
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -65,13 +65,14 @@ let g="";for(let k=0;k<=4;k++){const v=mx*k/4,yy=y(v);g+=`<line x1="${l}" x2="${
 let s="",xl="";vals.forEach((v,i)=>{const h=Math.max((H-t-b)*v/mx,v>0?1:0);s+=`<rect x="${l+i*bw+2}" y="${H-b-h}" width="${bw-4}" height="${h}" rx="2" fill="${color}" opacity=".85"><title>${dm(days[i])}: ${fmt(v)} год</title></rect>`;if(i%4==0||i==n-1)xl+=`<text x="${l+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${dm(days[i])}</text>`});
 return`<svg viewBox="0 0 ${W} ${H}">${g}${s}${xl}</svg>`}
 const D=window.DASH,now=new Date(),y1=iso(new Date(now-864e5)),y2=iso(new Date(now-2*864e5));
+function subKpi(id){const s=(D.subs||{})[id]||{},ks=Object.keys(s).sort();if(!ks.length)return"";const L=s[ks[ks.length-1]],P=ks.length>1?s[ks[ks.length-2]]:null;let ch;if(P){const dd=L.total-P.total;ch=`<span class="d ${dd>0?"up":dd<0?"dn":"fl"}">${dd>0?"▲ +":dd<0?"▼ ":"● "}${dd} з ${dm(ks[ks.length-2])}</span>`}else ch=`<span class="d ${L.gain28>0?"up":"fl"}">${L.gain28>0?"▲ +":""}${L.gain28} за 28 днів</span>`;return`<div class="kpi"><div class="l">Підписники · на ${dm(ks[ks.length-1])}</div><div class="v">${fmt(L.total)}</div>${ch}</div>`}
 let out="",latest="";
 for(const c of D.channels){const d=D.data[c.id]||{},col=COL[c.id]||"#2563eb",days=Object.keys(d).sort(),vw=days.map(k=>d[k].views||0),wh=days.map(k=>d[k].watchHours||0);
 const a=d[y1]?.views,b=d[y2]?.views,ha=d[y1]?.watchHours,hb=d[y2]?.watchHours,tv=vw.reduce((s,v)=>s+v,0),th=wh.reduce((s,v)=>s+v,0);
 if(days.length)latest=days[days.length-1];
 const vids=D.videos[c.id]||[],mxv=Math.max(...vids.map(v=>v.views),1);
 out+=`<section><h2><i style="background:${col}"></i>${c.name}</h2><div class="per">${days.length?dm(days[0])+" – "+dm(days[days.length-1]):"немає даних"}</div>
-<div class="kpis"><div class="kpi"><div class="l">Перегляди вчора</div><div class="v">${fmt(a)}</div>${delta(a,b)}</div>
+<div class="kpis">${subKpi(c.id)}<div class="kpi"><div class="l">Перегляди вчора</div><div class="v">${fmt(a)}</div>${delta(a,b)}</div>
 <div class="kpi"><div class="l">Години перегляду вчора</div><div class="v">${fmt(ha)}</div>${delta(ha,hb)}</div>
 <div class="kpi"><div class="l">Перегляди за період</div><div class="v">${fmt(tv)}</div><span class="d fl">${fmt(th)} год перегляду</span></div></div>
 <div class="charts"><div class="card"><h3>Перегляди по днях</h3>${line(days,vw,col)}</div><div class="card"><h3>Години перегляду по днях</h3>${bars(days,wh,col)}</div></div>
