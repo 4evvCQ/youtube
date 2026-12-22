@@ -1,1 +1,86 @@
-﻿{}
+﻿{
+    "2026-12-01":  {
+                       "views":  2,
+                       "watchHours":  0
+                   },
+    "2026-12-02":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-03":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-04":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-05":  {
+                       "views":  3,
+                       "watchHours":  0
+                   },
+    "2026-12-06":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-07":  {
+                       "views":  0,
+                       "watchHours":  0
+                   },
+    "2026-12-08":  {
+                       "views":  0,
+                       "watchHours":  0
+                   },
+    "2026-12-09":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-10":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-11":  {
+                       "views":  0,
+                       "watchHours":  0
+                   },
+    "2026-12-12":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-13":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-14":  {
+                       "views":  2,
+                       "watchHours":  0
+                   },
+    "2026-12-15":  {
+                       "views":  1,
+                       "watchHours":  0
+                   },
+    "2026-12-16":  {
+                       "views":  6,
+                       "watchHours":  0.9
+                   },
+    "2026-12-17":  {
+                       "views":  6,
+                       "watchHours":  1.8
+                   },
+    "2026-12-18":  {
+                       "views":  189,
+                       "watchHours":  4.5
+                   },
+    "2026-12-19":  {
+                       "views":  409,
+                       "watchHours":  4.1
+                   },
+    "2026-12-20":  {
+                       "views":  333,
+                       "watchHours":  4.6
+                   },
+    "2026-12-21":  {
+                       "views":  418,
+                       "watchHours":  1.7
+                   }
+}
