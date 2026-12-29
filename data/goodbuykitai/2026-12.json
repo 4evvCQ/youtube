@@ -88,7 +88,23 @@
                        "watchHours":  1
                    },
     "2026-12-23":  {
-                       "views":  708,
+                       "views":  699,
                        "watchHours":  6
+                   },
+    "2026-12-24":  {
+                       "views":  907,
+                       "watchHours":  8.1
+                   },
+    "2026-12-25":  {
+                       "views":  690,
+                       "watchHours":  6.5
+                   },
+    "2026-12-26":  {
+                       "views":  1302,
+                       "watchHours":  8.3
+                   },
+    "2026-12-27":  {
+                       "views":  1125,
+                       "watchHours":  5.9
                    }
 }
